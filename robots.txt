@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# PLATZHALTER: Adresse nach dem Livegang eintragen
+Sitemap: https://rasterfuchs.github.io/sitemap.xml
